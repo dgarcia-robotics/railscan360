@@ -35,7 +35,7 @@ State machine from power-on through scan: IDLE → HOMING → SCANNING → SCAN 
 
 ## Electrical Design
 
-Top sheet of the 7-page hierarchical KiCad schematic — power input, 5 V regulation, motion control, Pi 5 compute, HMI, and lighting as separate sheets with defined interconnects (full PDF in this repo):
+Top sheet of the 7-page hierarchical KiCad schematic — power input, 5 V regulation, motion control, Pi 5 compute, HMI, and lighting as separate sheets with defined interconnects. Full detail in [railscan360_schematic.pdf](railscan360_schematic.pdf):
 
 ![KiCad hierarchical schematic top sheet](railscan360_schematic_p1.png)
 
