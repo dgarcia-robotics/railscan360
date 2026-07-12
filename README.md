@@ -4,6 +4,8 @@ Lead electrical engineer on a two-semester production studio prototype: a rail-m
 
 **Course:** PDS300/PDS400 Production Studio · **Tools:** KiCad (hierarchical schematics), draw.io, RP2040-Zero, stepper drivers, perfboard assembly
 
+**Demo:** [Motor bring-up on YouTube](https://youtu.be/mPXQS6beEjI)
+
 ## Degree Objective
 
 **Objective 5 — Model, analyze, and design systems or processes that integrate hardware and software.**
@@ -55,5 +57,5 @@ Bring-up bench: soldered perfboard with the RP2040-Zero and both TMC2209 drivers
 
 ## Links
 
-- Motor bring-up demo: [YouTube link pending]
+- Motor bring-up demo: https://youtu.be/mPXQS6beEjI
 - Portfolio: https://www.garciarobotics.com/
