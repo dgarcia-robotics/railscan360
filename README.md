@@ -8,7 +8,7 @@ Lead electrical engineer on a two-semester production studio prototype: a rail-m
 
 ## Degree Objective
 
-**Objective 5 — Model, analyze, and design systems or processes that integrate hardware and software.**
+**Objective 5 — Model, analyze, and design systems or processes that integrate hardware and software to control autonomous mechanical systems.**
 
 This project is system design at the architecture level: functional flow, block diagrams, schematic capture, component selection, and firmware-driven motion — the modeling and analysis work that has to be right before anything gets built.
 
